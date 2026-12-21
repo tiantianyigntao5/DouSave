@@ -1,0 +1,10 @@
+build/
+input/*
+!input/README.md
+keys/
+*.apk
+*.jar
+*.dex
+*.keystore
+.idea/
+.DS_Store
